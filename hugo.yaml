@@ -1,0 +1,101 @@
+baseURL: https://5itomato.github.io/
+title: Tomato 的博客
+theme: PaperMod
+
+defaultContentLanguage: zh
+timeZone: Asia/Shanghai
+locale: zh-cn
+copyright: © 2026 Tomato
+enableRobotsTXT: true
+
+pagination:
+  pagerSize: 10
+
+mainSections:
+  - posts
+
+taxonomies:
+  category: categories
+  tag: tags
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 30
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 40
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 50
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production
+  description: 记录技术、学习与生活，分享长期积累的想法。
+  summary: 欢迎来到我的博客！这里记录技术探索、学习笔记，以及值得留下的思考。
+  author: Tomato
+  defaultTheme: auto
+  DateFormat: 2006 年 1 月 2 日
+
+  homeInfoParams:
+    Title: 你好，我是 Tomato
+    Content: 欢迎来到我的博客。这里记录技术探索、学习笔记，以及值得留下的思考。
+
+  socialIcons:
+    - name: github
+      title: GitHub
+      url: https://github.com/5itomato
+    - name: rss
+      title: RSS 订阅
+      url: /index.xml
+
+  ShowReadingTime: true
+  ShowWordCount: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  ShowAllPagesInArchive: true
+  ShowToc: true
+  TocOpen: false
+
+  assets:
+    disableHLJS: true
+    favicon: /favicon.svg
+    favicon16x16: /favicon.svg
+    favicon32x32: /favicon.svg
+    apple_touch_icon: /favicon.svg
+    safari_pinned_tab: /favicon.svg
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    style: monokai
+
+caches:
+  images:
+    dir: :cacheDir/images

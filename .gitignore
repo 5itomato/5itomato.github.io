@@ -1,0 +1,16 @@
+# Hugo generated files
+/public/
+/resources/_gen/
+/.hugo_build.lock
+
+# Hugo modules
+/hugo.work
+/hugo.work.sum
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/
+.idea/
